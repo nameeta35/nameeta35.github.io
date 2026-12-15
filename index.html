@@ -65,11 +65,11 @@
             <div class="company-line"><h2>Expedia Group</h2><span class="role-tag">Software Development Engineer II</span></div>
             <p class="experience-summary">Backend engineering for a high-scale payment platform spanning authentication and multiple supporting services.</p>
             <ul class="achievement-list">
-              <li><b>Payment APIs:</b> Designed and implemented shared gRPC payment interfaces, reducing latency by 30% on the targeted path and improving consistency across services.</li>
-              <li><b>Refund workflows:</b> Built REST APIs for refund processing that helped avoid more than $1M in compliance-related cost.</li>
-              <li><b>Event visibility:</b> Added payment attributes to Kinesis event flows, improving operational visibility by 25%.</li>
-              <li><b>Cloud-native delivery:</b> Contributed to moving services from ECS / CloudFormation workflows to an internal Kubernetes platform with automated build and deployment pipelines.</li>
-              <li><b>Data and runtime reliability:</b> Supported a zero-downtime MySQL 5.7 to 8.0 upgrade and validated Java 17 G1GC settings adopted by four services.</li>
+              <li><b>Refund authorization.</b> Led the design of a refund authorization workflow across two payments teams, eliminating over $1M in annual compliance fines. I exposed the batch service’s cancellation logic through a REST API so we could skip authorization for refunds that would cancel out with their original charges.</li>
+              <li><b>Payment APIs.</b> Designed and built a shared gRPC module that let services authorize, capture, refund, and check payments through the same API across providers. This reduced latency by 30% on the payment path we optimized.</li>
+              <li><b>Payment authentication.</b> Partnered with Payments BI and the Air team to track when Strong Customer Authentication (SCA) was enforced on flight bookings. I added the missing fields to payment events in Amazon Kinesis so analysts could measure enforcement directly.</li>
+              <li><b>Kubernetes migration.</b> Migrated two Java payment services from Amazon ECS to Expedia’s internal Kubernetes platform without downtime and helped migrate four more. I automated builds and deployments with GitHub Actions and Spinnaker.</li>
+              <li><b>Database and JVM upgrades.</b> Helped upgrade MySQL from 5.7 to 8.0 without downtime and validated Java 17 garbage collection settings (G1GC) that four services adopted.</li>
             </ul>
             <div class="tech-row"><span>Java</span><span>Kotlin</span><span>Python</span><span>gRPC</span><span>AWS</span><span>Kubernetes</span><span>MySQL</span><span>Terraform</span><span>Spinnaker</span><span>Datadog</span></div>
           </div>
