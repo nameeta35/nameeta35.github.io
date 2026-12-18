@@ -67,7 +67,15 @@
           <div class="experience-meta"><span class="mono">SEP 2019 — OCT 2022</span></div>
           <div class="experience-main">
             <div class="company-line"><h2>Maximus</h2><span class="role-tag">Automation</span></div>
-            <p class="experience-summary">Automated data entry for vehicle loan processing with Automation Anywhere, cutting data entry time by 60%.</p>
+            <p class="experience-summary">I built enterprise automations that eliminated over 10,000 hours of manual processing and cut process execution time by 60%.</p>
+            <ul class="achievement-list">
+              <li><b>Workload management:</b> Used Automation Anywhere queues to distribute work across bots and support processing of more than 1 billion records annually.</li>
+              <li><b>Reusable components:</b> Built shared C# and VB components to reduce duplicate work and speed up delivery across automation projects.</li>
+              <li><b>Production monitoring:</b> Automated bot failure detection with Splunk and VictorOps alerts. Built AWS QuickSight reports to help managers track automation performance.</li>
+              <li><b>Operational support:</b> Wrote troubleshooting guides and trained Tier 1 engineers to resolve known failures without developer intervention.</li>
+              <li><b>Recognition:</b> Received a Maximus Kudos Award for technical innovation, proactive problem-solving, and ownership of automation delivery.</li>
+            </ul>
+            <div class="tech-row"><span>Automation Anywhere V11</span><span>Automation 360</span><span>C#</span><span>VB</span><span>REST APIs</span><span>Amazon S3</span><span>QuickSight</span><span>Splunk</span><span>VictorOps</span></div>
           </div>
         </div>
         <div class="experience-card">
@@ -97,6 +105,8 @@
           <div class="writing-topics">
             <span>01 <b>Safe retries vs. storage overhead</b><small>I store idempotency keys in PostgreSQL. The extra index costs space, but a unique constraint prevents concurrent retries from creating duplicate records.</small></span>
             <span>02 <b>Concurrency vs. isolation</b><small>I use Read Committed for routine writes. It keeps concurrency high, but successive reads can see different data. I enforce uniqueness in the database instead of relying on an earlier read.</small></span>
+            <span>03 <b>AI agents · Proposed design</b><small>A Python worker would run an evaluation agent outside the API request and validate its output before saving it. This keeps model latency off the request path but requires job retries and recovery.</small></span>
+            <span>04 <b>Model Context Protocol (MCP) · Proposed design</b><small>A FastMCP server would expose only scoped, read-only tools over stdio. This adds a process to manage but keeps database writes under application control.</small></span>
           </div>
         </div>
         <div class="project-grid">
